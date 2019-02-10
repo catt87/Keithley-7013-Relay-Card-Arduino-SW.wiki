@@ -16,3 +16,6 @@ Example:
 
 Take note that the code is not properly developed and awkward. I have provided comments for some stuff so you can understand what's actually going on.
 
+Also, you can visit this page for more info and build history:
+https://electronicsplayground.blogspot.com/2019/02/keithley-7013-c-relay-card-headless.html
+
